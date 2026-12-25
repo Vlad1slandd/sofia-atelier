@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Портфолио — Фабрика мебели «София» Краснодар</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Golos+Text:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-mark"><span class="brand-name">СОФИЯ</span><span class="brand-city">Краснодар · Мебельная фабрика</span></a>
+      <nav class="header-nav" aria-label="Основная навигация">
+        <a href="index.html#lab3d">3D-разбор</a>
+        <a href="collections.html">Коллекции</a>
+        <a href="portfolio.html" style="color:var(--accent);">Портфолио</a>
+        <a href="wardrobes.html">Шкафы-купе</a>
+        <a href="index.html#calculator">Расчёт цены</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+      <div class="header-actions">
+        <a href="tel:+78612710271" class="header-phone tabular">+7 (861) 271-0-271</a>
+        <a href="index.html#calculator" class="btn btn-primary btn-sm">Скидка 5%</a>
+        <button type="button" class="burger-btn" id="burgerOpen" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileDrawer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="drawer-top"><span class="brand-name">СОФИЯ</span><button type="button" class="btn btn-outline-light btn-sm" id="burgerClose">Закрыть</button></div>
+    <nav class="drawer-links"><a href="index.html">Главная</a><a href="collections.html">Коллекции</a><a href="portfolio.html">Портфолио</a><a href="wardrobes.html">Шкафы-купе</a><a href="contacts.html">Контакты</a></nav>
+    <div class="drawer-contacts"><a href="tel:+78612710271">+7 (861) 271-0-271</a><a href="tel:+79184707106">+7 (918) 470-71-06</a></div>
+  </div>
+
+  <main>
+    <section class="subpage-hero">
+      <div class="container">
+        <h1>Портфолио реализованных объектов</h1>
+        <p>Каждый месяц фабрика мебели «София» устанавливает более 40 кухонных гарнитуров и шкафов-купе в Краснодаре и Краснодарском крае.</p>
+      </div>
+    </section>
+
+    <section class="band-portfolio">
+      <div class="container">
+        <div class="filter-tabs">
+          <button type="button" class="filter-tab active" data-filter="all">Все проекты</button>
+          <button type="button" class="filter-tab" data-filter="kitchen">Кухни</button>
+          <button type="button" class="filter-tab" data-filter="wardrobe">Шкафы-купе</button>
+        </div>
+
+        <div class="gallery-grid">
+          <article class="project-item span-7" data-category="kitchen">
+            <div class="project-media"><img src="assets/hero-kitchen.jpg" alt="Кухня с островом из травертина"></div>
+            <div class="project-info"><h2>Остров из травертина и шпон ореха</h2><span class="project-meta">Италия · 4,6 п.м.</span></div>
+            <p class="project-desc">Монолитный остров, скрытые пеналы до потолка, тёплая подсветка рабочей зоны.</p>
+          </article>
+          <article class="project-item span-5" data-category="kitchen">
+            <div class="project-media"><img src="assets/prestige-kitchen.jpg" alt="Графитовая кухня Престиж"></div>
+            <div class="project-info"><h2>Графит и натуральный дуб</h2><span class="project-meta">Престиж · 3,8 п.м.</span></div>
+            <p class="project-desc">Матовая эмаль без ручек и открытые акценты в дубе.</p>
+          </article>
+          <article class="project-item span-6" data-category="kitchen">
+            <div class="project-media"><img src="assets/sofia-modern.webp" alt="Классическая кухня София"></div>
+            <div class="project-info"><h2>Классика с порталом и резьбой</h2><span class="project-meta">Реальный объект «София»</span></div>
+            <p class="project-desc">Резной портал вытяжки и светлые фрезерованные фасады.</p>
+          </article>
+          <article class="project-item span-6" data-category="kitchen">
+            <div class="project-media"><img src="assets/sofia-classic.webp" alt="Итальянский массив ореха"></div>
+            <div class="project-info"><h2>Массив ореха и стеклянные витрины</h2><span class="project-meta">Италия · Реальный объект</span></div>
+            <p class="project-desc">Итальянские фасады из натурального дерева и фурнитура мягкого закрывания.</p>
+          </article>
+          <article class="project-item span-7" data-category="wardrobe">
+            <div class="project-media"><img src="assets/sofia-wardrobe.webp" alt="Зеркальный шкаф-купе София"></div>
+            <div class="project-info"><h2>Шкаф-купе с зеркальными фасадами</h2><span class="project-meta">Шкафы-купе · Реальный объект</span></div>
+            <p class="project-desc">Бесшумный алюминиевый профиль, пескоструйный декор и индивидуальное наполнение.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><span class="footer-brand">СОФИЯ</span><span style="margin-left:14px;">г. Краснодар, ул. Восточно-Кругликовская, 22, этаж&nbsp;2</span></div>
+      <div class="footer-links"><a href="index.html">Главная</a><a href="collections.html">Коллекции</a><a href="wardrobes.html">Шкафы-купе</a><a href="contacts.html">Контакты</a><a href="privacy.html">Политика ПДн</a><a href="consent.html">Согласие 152-ФЗ</a><a href="cookies.html">Cookie</a><a href="#" data-open-cookie-settings>Настройки cookie</a></div>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

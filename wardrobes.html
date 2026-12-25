@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Шкафы-купе на заказ — Фабрика мебели «София» Краснодар</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Golos+Text:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-mark"><span class="brand-name">СОФИЯ</span><span class="brand-city">Краснодар · Мебельная фабрика</span></a>
+      <nav class="header-nav" aria-label="Основная навигация">
+        <a href="index.html#lab3d">3D-разбор</a>
+        <a href="collections.html">Коллекции</a>
+        <a href="portfolio.html">Портфолио</a>
+        <a href="wardrobes.html" style="color:var(--accent);">Шкафы-купе</a>
+        <a href="index.html#calculator">Расчёт цены</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+      <div class="header-actions">
+        <a href="tel:+78612710271" class="header-phone tabular">+7 (861) 271-0-271</a>
+        <a href="index.html#calculator" class="btn btn-primary btn-sm">Скидка 5%</a>
+        <button type="button" class="burger-btn" id="burgerOpen" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileDrawer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="drawer-top"><span class="brand-name">СОФИЯ</span><button type="button" class="btn btn-outline-light btn-sm" id="burgerClose">Закрыть</button></div>
+    <nav class="drawer-links"><a href="index.html">Главная</a><a href="collections.html">Коллекции</a><a href="portfolio.html">Портфолио</a><a href="wardrobes.html">Шкафы-купе</a><a href="contacts.html">Контакты</a></nav>
+    <div class="drawer-contacts"><a href="tel:+78612710271">+7 (861) 271-0-271</a><a href="tel:+79184707106">+7 (918) 470-71-06</a></div>
+  </div>
+
+  <main>
+    <section class="subpage-hero">
+      <div class="container">
+        <h1>Шкафы-купе на заказ в Краснодаре</h1>
+        <p>Изготавливаем встроенные и корпусные шкафы-купе в прихожую, спальню и гардеробную под точные размеры помещения: двустворчатые, трёхстворчатые, угловые, зеркальные и деревянные.</p>
+      </div>
+    </section>
+
+    <section class="band-wardrobes">
+      <div class="container atelier-split">
+        <div class="atelier-photo"><img src="assets/sofia-wardrobe.webp" alt="Шкаф-купе фабрики София"></div>
+        <div>
+          <h2 style="font-family:var(--font-display); font-size:2.4rem; font-weight:400;">Индивидуальное наполнение и бесшумный ход</h2>
+          <dl class="standards-list">
+            <div class="standard-row"><dt>Конфигурации</dt><dd>Прямые, угловые, встроенные в нишу, двух- и трёхстворчатые шкафы до потолка.</dd></div>
+            <div class="standard-row"><dt>Фасады</dt><dd>Зеркало (бронза, графит, серебро), пескоструйный узор, однотонный матовый МДФ, шпон и массив.</dd></div>
+            <div class="standard-row"><dt>Гарантия</dt><dd>Официальная гарантия 18–24 мес., расчётный срок службы от 15 лет, выезд мастеров в выходные.</dd></div>
+          </dl>
+          <div class="hero-cta-row"><a href="contacts.html" class="btn btn-accent">Записаться на замер</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><span class="footer-brand">СОФИЯ</span><span style="margin-left:14px;">г. Краснодар, ул. Восточно-Кругликовская, 22, этаж&nbsp;2</span></div>
+      <div class="footer-links"><a href="index.html">Главная</a><a href="collections.html">Коллекции</a><a href="portfolio.html">Портфолио</a><a href="contacts.html">Контакты</a><a href="privacy.html">Политика ПДн</a><a href="consent.html">Согласие 152-ФЗ</a><a href="cookies.html">Cookie</a><a href="#" data-open-cookie-settings>Настройки cookie</a></div>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Фабрика мебели «София» — Кухни и шкафы-купе на заказ в Краснодаре</title>
+  <meta name="description" content="Фирменный салон фабрики мебели «София» в Краснодаре: современные кухни и шкафы-купе от производителя от 50 000 ₽/п.м. Интерактивный 3D-разбор интерьера, расчёт проекта со скидкой 5%, гарантия и сервис по Краснодарскому краю.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="apple-touch-icon" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Golos+Text:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-mark" aria-label="Фабрика мебели «София» — на главную">
+        <span class="brand-name">СОФИЯ</span>
+        <span class="brand-city">Краснодар · Мебельная фабрика</span>
+      </a>
+
+      <nav class="header-nav" aria-label="Основная навигация">
+        <a href="#lab3d">3D-разбор</a>
+        <a href="collections.html">Коллекции</a>
+        <a href="portfolio.html">Портфолио</a>
+        <a href="wardrobes.html">Шкафы-купе</a>
+        <a href="#calculator">Расчёт цены</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+78612710271" class="header-phone tabular">+7 (861) 271-0-271</a>
+        <a href="#calculator" class="btn btn-primary btn-sm">Скидка 5%</a>
+        <button type="button" class="burger-btn" id="burgerOpen" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="drawer-top">
+      <span class="brand-name">СОФИЯ</span>
+      <button type="button" class="btn btn-outline-light btn-sm" id="burgerClose" aria-label="Закрыть меню">Закрыть</button>
+    </div>
+    <nav class="drawer-links" aria-label="Мобильное меню">
+      <a href="index.html#lab3d">3D-разбор кухни</a>
+      <a href="collections.html">Коллекции и цены</a>
+      <a href="portfolio.html">Реализованные проекты</a>
+      <a href="wardrobes.html">Шкафы-купе и стандарты</a>
+      <a href="index.html#calculator">Калькулятор и скидка 5%</a>
+      <a href="contacts.html">Фирменный салон</a>
+    </nav>
+    <div class="drawer-contacts">
+      <span>г. Краснодар, ул. Восточно-Кругликовская, 22, этаж&nbsp;2</span>
+      <a href="tel:+78612710271" class="tabular">+7 (861) 271-0-271</a>
+      <a href="tel:+79184707106" class="tabular">+7 (918) 470-71-06</a>
+      <a href="mailto:m.i.ko@bk.ru">m.i.ko@bk.ru</a>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- HERO: fits 100% above the fold on 1366x768, 1440x900, and 375x812 (with photo on screen 1!) -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 class="reveal" style="--i:0">Современные кухни <em>от производителя</em> в Краснодаре</h1>
+          <p class="hero-lead reveal" style="--i:1">
+            Прямое производство фабрики «София» без дилерских наценок: МДФ, шёлковая эмаль, шпон и итальянский массив с ресурсом от 15 лет.
+          </p>
+          <div class="hero-cta-row reveal" style="--i:2">
+            <a href="#lab3d" class="btn btn-primary">
+              <span>Разобрать кухню в 3D</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg>
+            </a>
+            <a href="#calculator" class="btn btn-outline">Расчёт со скидкой 5%</a>
+          </div>
+
+          <div class="hero-facts reveal" style="--i:3">
+            <div>
+              <div class="hero-fact-val tabular">150+</div>
+              <div class="hero-fact-label">моделей кухонь и шкафы-купе</div>
+            </div>
+            <div>
+              <div class="hero-fact-val tabular">40+</div>
+              <div class="hero-fact-label">сданных объектов в месяц</div>
+            </div>
+            <div>
+              <div class="hero-fact-val tabular">15 лет</div>
+              <div class="hero-fact-label">срок службы и гарантия</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media reveal" style="--i:1">
+          <div class="hero-photo-frame">
+            <img src="assets/hero-kitchen.jpg" alt="Архитектурная кухня фабрики мебели София с островом из травертина и шпоном ореха" width="1440" height="960">
+          </div>
+          <div class="hero-caption-bar">
+            <span>Коллекция «Италия» · Массив дуба и травертин</span>
+            <span class="mono">от 80 000 ₽ / п.м.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3D ADAPTIVE REAL-ROOM KITCHEN LAB -->
+    <section class="lab-section" id="lab3d" aria-label="Интерактивная 3D-модель сборки и разбора кухни в интерьере">
+      <div class="container">
+        <div class="lab-header">
+          <h2>Интерактивная 3D-кухня в живом интерьере</h2>
+          <p>
+            Переключайте коллекции «Эконом», «Престиж» и «Италия» — меняется не только гарнитур, но и отделка стен, пол, молдинги и свет всей комнаты. Потяните ползунок разборки или откройте ящики, чтобы изучить внутреннюю инженерию.
+          </p>
+        </div>
+
+        <div class="lab-workspace">
+          <div class="canvas-stage">
+            <div class="stage-top-bar">
+              <div class="collection-switch" role="tablist" aria-label="Выбор коллекции и интерьера на 3D-модели">
+                <button type="button" class="col-tab" data-collection="econom">Эконом</button>
+                <button type="button" class="col-tab active" data-collection="prestige">Престиж</button>
+                <button type="button" class="col-tab" data-collection="italy">Италия</button>
+              </div>
+
+              <div class="camera-presets" aria-label="Ракурсы камеры">
+                <button type="button" class="cam-btn active" data-cam="overview">Интерьер</button>
+                <button type="button" class="cam-btn" data-cam="exploded">Разбор слоёв</button>
+                <button type="button" class="cam-btn" data-cam="hardware">Фурнитура</button>
+                <button type="button" class="cam-btn" data-cam="worktop">Столешница</button>
+              </div>
+            </div>
+
+            <div class="canvas-viewport">
+              <canvas id="kitchen3dCanvas" aria-label="Интерактивная 3D-сцена кухни в комнате"></canvas>
+            </div>
+
+            <div class="stage-bottom-bar">
+              <div class="explode-control">
+                <div class="explode-meta">
+                  <strong>Сборка / послойный разбор узлов</strong>
+                  <span id="explodeValue">0%</span>
+                </div>
+                <input type="range" min="0" max="100" value="0" id="explodeSlider" class="range-slider" aria-label="Степень разбора 3D-модели кухни">
+              </div>
+
+              <div class="stage-action-btns">
+                <button type="button" class="btn btn-accent btn-sm" id="btnAnimateAssembly">Собрать по шагам</button>
+                <button type="button" class="btn btn-outline-light btn-sm" id="btnToggleOpen">Открыть ящики и фасады</button>
+              </div>
+            </div>
+          </div>
+
+          <aside class="lab-panel" aria-label="Спецификация 3D-модели">
+            <div>
+              <div class="panel-spec-head">
+                <h3 class="panel-collection-name" id="panelColName">Коллекция «Престиж»</h3>
+                <div class="panel-collection-price" id="panelColPrice">от 60 000 ₽ / п.м.</div>
+                <p class="panel-collection-desc" id="panelColDesc">
+                  Современный архитектурный интерьер: шёлковая эмаль графит, рифлёный шпон ореха, стены из тёплого микроцемента, латунный профиль Gola.
+                </p>
+              </div>
+
+              <ul class="layer-list" style="margin-top:14px;" aria-label="Слои сборки кухни">
+                <li>
+                  <button type="button" class="layer-item" data-layer="plinth">
+                    <span class="layer-num">01</span>
+                    <span>
+                      <span class="layer-title">Цоколь и опоры с LED</span>
+                      <span class="layer-note">Регулировка под неровности пола и влагозащитный цоколь</span>
+                    </span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="layer-item" data-layer="carcass">
+                    <span class="layer-num">02</span>
+                    <span>
+                      <span class="layer-title">Модульный корпус 18 мм</span>
+                      <span class="layer-note">Жёсткие траверсы и герметичная кромка против влаги</span>
+                    </span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="layer-item" data-layer="hardware">
+                    <span class="layer-num">03</span>
+                    <span>
+                      <span class="layer-title">Европейская фурнитура</span>
+                      <span class="layer-note">Скрытые направляющие, тандембоксы и петли с доводчиками</span>
+                    </span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="layer-item" data-layer="countertop">
+                    <span class="layer-num">04</span>
+                    <span>
+                      <span class="layer-title">Столешница, мойка и индукция</span>
+                      <span class="layer-note">Монолитный камень и фартук с точной врезкой техники</span>
+                    </span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="layer-item" data-layer="appliances">
+                    <span class="layer-num">05</span>
+                    <span>
+                      <span class="layer-title">Колонна встроенной техники</span>
+                      <span class="layer-note">Вентилируемая ниша под духовой шкаф и СВЧ</span>
+                    </span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="layer-item" data-layer="facades">
+                    <span class="layer-num">06</span>
+                    <span>
+                      <span class="layer-title">Фасады и витрина со стеклом</span>
+                      <span class="layer-note">МДФ, эмаль, шпон или итальянский массив с LED-линией</span>
+                    </span>
+                  </button>
+                </li>
+              </ul>
+            </div>
+
+            <a href="#calculator" class="btn btn-accent" style="width:100%;">Рассчитать такую кухню по моим размерам</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- COLLECTIONS -->
+    <section class="band-collections" id="collections">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="reveal">Три коллекции — единый стандарт сборки</h2>
+          <p class="reveal" style="--i:1">
+            Тариф меняет только фасады и отделку, а корпус, европейская фурнитура и гарантия остаются одинаково высокими. <a href="collections.html" style="text-decoration:underline; color:var(--accent);">Подробное сравнение материалов →</a>
+          </p>
+        </div>
+
+        <div class="collections-rows">
+          <article class="collection-row reveal" style="--i:0">
+            <div>
+              <h3 class="col-row-title">Эконом</h3>
+              <div class="col-row-sub">Современный МДФ и практичность</div>
+            </div>
+            <p class="col-row-specs">
+              Матовые и текстурные фасады МДФ, влагостойкая столешница, европейская фурнитура.
+            </p>
+            <div class="col-row-price">
+              от 50 000 ₽
+              <span>за погонный метр</span>
+            </div>
+            <button type="button" class="btn btn-outline btn-sm" data-select-3d="econom">Смотреть в 3D</button>
+          </article>
+
+          <article class="collection-row reveal" style="--i:1">
+            <div>
+              <h3 class="col-row-title">Престиж</h3>
+              <div class="col-row-sub">Эмаль, лакокраска и натуральный шпон</div>
+            </div>
+            <p class="col-row-specs">
+              Многослойная шёлковая эмаль в любой оттенок по палитрам RAL/NCS, профильные ручки Gola, шпонированные акценты и скрытые направляющие плавного хода без люфтов.
+            </p>
+            <div class="col-row-price">
+              от 60 000 ₽
+              <span>за погонный метр</span>
+            </div>
+            <button type="button" class="btn btn-outline btn-sm" data-select-3d="prestige">Смотреть в 3D</button>
+          </article>
+
+          <article class="collection-row reveal" style="--i:2">
+            <div>
+              <h3 class="col-row-title">Италия</h3>
+              <div class="col-row-sub">Итальянские фасады из массива дерева</div>
+            </div>
+            <p class="col-row-specs">
+              Фасады из массива ценных пород дерева итальянского производства, тонированные стеклянные витрины в алюминиевом профиле, интегрированная подсветка и каменные столешницы.
+            </p>
+            <div class="col-row-price">
+              от 80 000 ₽
+              <span>за погонный метр</span>
+            </div>
+            <button type="button" class="btn btn-primary btn-sm" data-select-3d="italy">Смотреть в 3D</button>
+          </article>
+        </div>
+
+        <div class="meter-note reveal" style="--i:3">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" style="color:var(--accent); flex-shrink:0; margin-top:2px;"><circle cx="12" cy="12" r="9"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          <div>
+            <h4 class="spec-subhead">Как считается погонный метр на фабрике «София»</h4>
+            <p>
+              Погонный метр показывает базовую цену одного метра длины гарнитура вне зависимости от его высоты и глубины, чтобы вам было проще сравнить сегменты до замера. При этом в каждом тарифе используются проверенные плиты, износостойкие кромки и оригинальные европейские механизмы: кухня из коллекции «Эконом» собирается на тех же станках и проходит тот же отдел контроля качества, что и проекты в массиве «Италия», с неизменным сроком службы от 15 лет и обслуживанием по всему Краснодарскому краю.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section class="band-portfolio section-alt" id="portfolio">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="reveal">Реализованные проекты в Краснодаре</h2>
+          <p class="reveal" style="--i:1">
+            Более 40 сданных кухонь и шкафов-купе ежемесячно. <a href="portfolio.html" style="text-decoration:underline; color:var(--accent);">Открыть полное портфолио →</a>
+          </p>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Фильтр проектов">
+          <button type="button" class="filter-tab active" data-filter="all">Все проекты</button>
+          <button type="button" class="filter-tab" data-filter="kitchen">Кухни</button>
+          <button type="button" class="filter-tab" data-filter="wardrobe">Шкафы-купе</button>
+        </div>
+
+        <div class="gallery-grid">
+          <article class="project-item span-7 reveal" data-category="kitchen" style="--i:0">
+            <div class="project-media">
+              <img src="assets/prestige-kitchen.jpg" alt="Минималистичная кухня Престиж в графитовой эмали с дубовыми полками" loading="lazy">
+            </div>
+            <div class="project-info">
+              <h3>Графит и натуральный дуб</h3>
+              <span class="project-meta">Престиж · 3,8 п.м.</span>
+            </div>
+            <p class="project-desc">Матовая эмаль без ручек, встроенная индукция и тёплая линейная подсветка.</p>
+          </article>
+
+          <article class="project-item span-5 reveal" data-category="kitchen" style="--i:1">
+            <div class="project-media">
+              <img src="assets/sofia-modern.webp" alt="Классическая кухня с резным порталом от фабрики София в Краснодаре" loading="lazy">
+            </div>
+            <div class="project-info">
+              <h3>Классика с порталом и резьбой</h3>
+              <span class="project-meta">Реальный объект «София»</span>
+            </div>
+            <p class="project-desc">Декоративный портал вытяжки и фрезерованные фасады.</p>
+          </article>
+
+          <article class="project-item span-6 reveal" data-category="kitchen" style="--i:2">
+            <div class="project-media">
+              <img src="assets/sofia-classic.webp" alt="Кухня коллекции Италия из массива ореха от фабрики София" loading="lazy">
+            </div>
+            <div class="project-info">
+              <h3>Массив ореха и стеклянные витрины</h3>
+              <span class="project-meta">Италия · Реальный объект</span>
+            </div>
+            <p class="project-desc">Итальянские фасады из натурального дерева, витринные секции со стеклом и фурнитура мягкого закрывания с гарантией до двух лет.</p>
+          </article>
+
+          <article class="project-item span-6 reveal" data-category="wardrobe" style="--i:3">
+            <div class="project-media">
+              <img src="assets/sofia-wardrobe.webp" alt="Шкаф-купе с зеркальными фасадами от фабрики мебели София" loading="lazy">
+            </div>
+            <div class="project-info">
+              <h3>Шкаф-купе с зеркальными фасадами</h3>
+              <span class="project-meta">Шкафы-купе · Реальный объект</span>
+            </div>
+            <p class="project-desc">Бесшумная алюминиевая система скольжения и точная подгонка под нишу.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WARDROBES & STANDARDS -->
+    <section class="band-wardrobes" id="wardrobes">
+      <div class="container atelier-split">
+        <div class="atelier-photo reveal">
+          <img src="assets/sofia-wardrobe.webp" alt="Фирменный шкаф-купе на заказ фабрики мебели София" loading="lazy">
+        </div>
+
+        <div class="reveal" style="--i:1">
+          <h2 style="font-family:var(--font-display); font-size:clamp(2.1rem,3.8vw,3.4rem); font-weight:400; line-height:1.05; letter-spacing:-0.028em;">
+            Шкафы-купе и гарантийный сервис напрямую с фабрики
+          </h2>
+          <p style="margin-top:16px; color:var(--ink-muted); max-width:58ch;">
+            Мебель «София» реализуется исключительно через фирменные салоны — без посредников и с полным сопровождением от замера до монтажа. Проектируем двустворчатые, трёхстворчатые, угловые, зеркальные и деревянные шкафы-купе под сложную геометрию комнат. <a href="wardrobes.html" style="text-decoration:underline; color:var(--accent);">Подробнее о шкафах-купе →</a>
+          </p>
+
+          <dl class="standards-list">
+            <div class="standard-row">
+              <dt><h4 class="spec-subhead">Прямое производство</h4></dt>
+              <dd>Собственная сборка в Краснодаре по индивидуальным эскизам или на базе 150+ моделей.</dd>
+            </div>
+            <div class="standard-row">
+              <dt><h4 class="spec-subhead">Материалы и узлы</h4></dt>
+              <dd>От МДФ и эмали до итальянского массива ценных пород с оригинальными европейскими доводчиками.</dd>
+            </div>
+            <div class="standard-row">
+              <dt><h4 class="spec-subhead">Сервис в выходные</h4></dt>
+              <dd>Гарантия 18–24 месяца и срок службы от 15 лет; выездные бригады работают по всему Краснодарскому краю.</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5-STEP CALCULATOR -->
+    <section class="band-calculator section-alt" id="calculator">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="reveal">Рассчитайте стоимость кухни за 5 шагов</h2>
+          <p class="reveal" style="--i:1">
+            Калькулятор сразу считает вилку цены со скидкой 5% и готовит спецификацию для дизайнера.
+          </p>
+        </div>
+
+        <div class="quiz-box reveal" style="--i:1">
+          <div>
+            <div class="quiz-progress-bar">
+              <div class="quiz-progress-fill" id="quizProgressFill"></div>
+            </div>
+            <div class="quiz-step-label" id="quizStepLabel">Шаг 1 из 5</div>
+            <h3 class="quiz-question" id="quizQuestion">Какая планировка кухни планируется?</h3>
+            <div id="quizBody"></div>
+            <div class="quiz-nav">
+              <button type="button" class="btn btn-outline btn-sm" id="quizPrev">Назад</button>
+              <button type="button" class="btn btn-primary btn-sm" id="quizNext">Далее</button>
+            </div>
+          </div>
+
+          <aside class="quiz-summary" aria-label="Предварительный расчёт">
+            <h3>Предварительная смета</h3>
+            <div class="summary-price tabular" id="summaryPrice">от 198 000 ₽ до 234 000 ₽</div>
+            <div class="summary-discount">Включая скидку 5% при заявке с сайта и бесплатный дизайн-проект</div>
+            <ul class="summary-lines" id="summaryLines"></ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTS -->
+    <section class="band-contacts" id="contacts">
+      <div class="container contacts-grid">
+        <div class="reveal">
+          <h2 style="font-family:var(--font-display); font-size:clamp(2.2rem,4vw,3.5rem); font-weight:400; line-height:1.04; letter-spacing:-0.028em;">
+            Фирменный салон «София» в Краснодаре
+          </h2>
+          <p style="margin-top:14px; color:var(--ink-muted); max-width:48ch;">
+            Посмотрите образцы фасадов, камня и фурнитуры вживую — дизайнер бесплатно подготовит эскиз.
+          </p>
+
+          <dl class="contact-block-list">
+            <div class="contact-item">
+              <dt><h4 class="spec-subhead">Адрес салона</h4></dt>
+              <dd>г. Краснодар, ул. Восточно-Кругликовская, 22, этаж&nbsp;2</dd>
+            </div>
+            <div class="contact-item">
+              <dt><h4 class="spec-subhead">Телефоны</h4></dt>
+              <dd class="contact-phones">
+                <a href="tel:+78612710271" class="tabular">+7 (861) 271-0-271</a>
+                <a href="tel:+79184707106" class="tabular">+7 (918) 470-71-06</a>
+              </dd>
+            </div>
+            <div class="contact-item">
+              <dt><h4 class="spec-subhead">Почта</h4></dt>
+              <dd><a href="mailto:m.i.ko@bk.ru">m.i.ko@bk.ru</a></dd>
+            </div>
+            <div class="contact-item">
+              <dt><h4 class="spec-subhead">График работы</h4></dt>
+              <dd id="workingHours">Пн–Сб: с 10:00 до 19:00 (без перерывов) · Выходной: воскресенье</dd>
+            </div>
+          </dl>
+
+          <div class="messenger-links">
+            <a href="https://wa.me/79184707106?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%20%D0%BA%D1%83%D1%85%D0%BD%D0%B8%20%D0%B2%20%D1%81%D0%B0%D0%BB%D0%BE%D0%BD%D0%B5%20%C2%AB%D0%A1%D0%BE%D1%84%D0%B8%D1%8F%C2%BB." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              <span>Написать в WhatsApp</span>
+            </a>
+            <a href="https://yandex.ru/navi/org/sofiya/1247879827" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Яндекс.Карты</span>
+            </a>
+            <a href="contacts.html" class="btn btn-outline btn-sm">Схема проезда</a>
+          </div>
+        </div>
+
+        <div class="contact-card reveal" style="--i:1">
+          <h3>Бесплатная консультация дизайнера</h3>
+          <p>Оставьте контакты — перезвоним, разберём планировку и назовём точную смету.</p>
+          <form id="callbackForm" action="send.php" method="POST" novalidate>
+            <input type="hidden" name="source" value="home_callback">
+            <div class="field-grid">
+              <div class="field">
+                <label for="cbName">Имя</label>
+                <input id="cbName" name="name" type="text" placeholder="Ваше имя" required>
+              </div>
+              <div class="field">
+                <label for="cbPhone">Телефон</label>
+                <input id="cbPhone" name="phone" type="tel" placeholder="+7 (918) 000-00-00" required>
+              </div>
+            </div>
+            <div class="field" style="margin-top:14px;">
+              <label for="cbComment">Что планируете заказать (необязательно)</label>
+              <textarea id="cbComment" name="comment" rows="3" placeholder="Например: угловая кухня 3,2 м, коллекция Престиж или шкаф-купе в спальню"></textarea>
+            </div>
+            <label class="consent-row">
+              <input id="cbConsent" name="consent" type="checkbox" value="1" required>
+              <span>Я ознакомлен(а) с <a href="privacy.html" target="_blank" rel="noopener">Политикой конфиденциальности</a> и даю <a href="consent.html" target="_blank" rel="noopener">согласие на обработку персональных данных</a> (152-ФЗ).</span>
+            </label>
+            <button type="submit" class="btn btn-accent" style="width:100%; margin-top:20px;">Заказать бесплатную консультацию</button>
+            <div id="callbackStatus" class="form-status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <span class="footer-brand">СОФИЯ</span>
+        <span style="margin-left:14px;">Фабрика мебели в Краснодаре · ул. Восточно-Кругликовская, 22, этаж&nbsp;2</span>
+      </div>
+      <div class="footer-links">
+        <a href="collections.html">Коллекции</a>
+        <a href="portfolio.html">Портфолио</a>
+        <a href="wardrobes.html">Шкафы-купе</a>
+        <a href="contacts.html">Контакты</a>
+        <a href="privacy.html">Политика ПДн</a>
+        <a href="consent.html">Согласие 152-ФЗ</a>
+        <a href="cookies.html">Cookie</a>
+        <a href="#" data-open-cookie-settings>Настройки cookie</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="vendor/three.min.js"></script>
+  <script src="vendor/OrbitControls.js"></script>
+  <script src="kitchen3d.js?v=3"></script>
+  <script src="app.js?v=3"></script>
+</body>
+</html>
