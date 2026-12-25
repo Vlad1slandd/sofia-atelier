@@ -1359,6 +1359,14 @@ h4.spec-subhead {
   color: var(--ink-on-dark);
 }
 
+.footer-demo {
+  margin-top: 22px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-dark);
+  font-size: 0.78rem;
+  color: var(--ink-on-dark-muted);
+}
+
 /* ==========================================================================
    LEGAL DOCUMENTS & CONSENT LINKS (152-FZ)
    ========================================================================== */
